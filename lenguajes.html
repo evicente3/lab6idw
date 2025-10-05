@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preferencias de Lenguajes</title>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">MiSitioWeb</div>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="lenguajes.html">lenguajes</a></li>
+                        <li><a href="validacion.html">Validación</a></li>
+                        <li><a href="cursos.html">Cursos</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <main>
+        <h2>Formulario de lenguajes</h2>
+        <div>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTALJVzIfUhBMtwVOkKFgcTPqyH0PKIqg0rfA&s"
+             alt="Foto de perfil" width="50" height="50">
+        </div>
+        <br><br>
+        <form action="#" method="POST">
+            <fieldset>
+                <legend>¿Qué lenguajes conoces?</legend>
+                <div>
+                    <input type="checkbox" id="html" name="lenguajes" value="HTML">
+                    <label for="html">HTML</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="css" name="lenguajes" value="CSS">
+                    <label for="css">CSS</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="javascript" name="lenguajes" value="JavaScript">
+                    <label for="javascript">JavaScript</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="python" name="lenguajes" value="Python">
+                    <label for="python">Python</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="java" name="lenguajes" value="Java">
+                    <label for="java">Java</label>
+                </div>
+            <br><br>
+            <div>
+                <label for="horas">¿Cuántas horas de programación estudias al día?</label>
+                <input type="number" id="horas" name="horas" min="0" max="24" step="0.5">
+            </div>
+            <br><br>
+            <div>
+                <button type="submit">Guardar</button>
+            </div>
+             </fieldset>
+        </form>
+    </main>-
+    <footer>
+        <p>&copy; 2023 Mi Portal de Programación. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
